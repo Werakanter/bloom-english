@@ -1,0 +1,41 @@
+{
+  "name": "Bloom English — angielski B2–C1",
+  "short_name": "Bloom English",
+  "description": "Przyjazny kurs angielskiego B2–C1 z lekcjami, fiszkami i powtórkami. Działa offline.",
+  "lang": "pl",
+  "start_url": "./#start",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8f7fc",
+  "theme_color": "#6d3bd1",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Fiszki",
+      "short_name": "Fiszki",
+      "url": "./#practice/flashcards",
+      "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Lekcje",
+      "short_name": "Lekcje",
+      "url": "./#lessons",
+      "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
